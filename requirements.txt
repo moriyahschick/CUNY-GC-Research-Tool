@@ -1,0 +1,4 @@
+numpy
+scipy<2
+matplotlib
+opencv-python>=4,<5
