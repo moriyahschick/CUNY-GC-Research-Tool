@@ -7,7 +7,7 @@ This project explores the use of edge detection and geometric properties to iden
 
 ## Requirements
 
-- Python 3 (tested with Python 3.11.6)
+- Python 3
 - NumPy
 - SciPy
 - Matplotlib
